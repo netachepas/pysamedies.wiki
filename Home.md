@@ -11,35 +11,35 @@ http://pygame.org/download.shtml
 aussi installer les dependances: numpy (et ...?)
 http://matplotlib.org/downloads.html
 ### Gérard Swinnen "Apprendre à programmer avec Python"
-http://inforef.be/swi/download/apprendre_python.pdf
-
-http://inforef.be/swi/download/apprendre_python.odt
+http://inforef.be/swi/download/apprendre_python.pdf  
+http://inforef.be/swi/download/apprendre_python.odt  
+(on est au chapitre 10, on a passé le 8 et 9)
   
 ## Downloads proposés/Adresses utiles
 ### Pycharm
-Un éditeur python open source & free (version community) que j'utilise maintenant et que je trouve excellent (e.a. on peut faire tourner le programme à l'intérieur de l'éditeur, et on ne doit pas passer par la ligne de commande)
+Un éditeur python open source & free (version community) que j'utilise maintenant et que je trouve excellent (e.a. on peut faire tourner le programme à l'intérieur de l'éditeur, et on ne doit pas passer par la ligne de commande)  
 https://www.jetbrains.com/pycharm/download
 
 ### Matplotlib/Pyplot
-http://matplotlib.org/api/pyplot_summary.html
-overview de toutes les commandes pyplot
-http://matplotlib.org/examples/index.html
+http://matplotlib.org/api/pyplot_summary.html  
+overview de toutes les commandes pyplot  
+http://matplotlib.org/examples/index.html  
 overview de ce qui possible avec matplotlib + code
 
 ### Pygame Tutorials
-http://pygame.org/wiki/tutorials#Fran%C3%A7ais%20%28french%29
-un tutoriel online en français 
-http://usingpython.com/pygame-intro/
-Online, bonne explication pour faire un game style minecraft, semble amusant 
-http://thepythongamebook.com/en:start
-Online, semble très complet
+http://pygame.org/wiki/tutorials#Fran%C3%A7ais%20%28french%29  
+un tutoriel online en français   
+http://usingpython.com/pygame-intro/  
+Online, bonne explication pour faire un game style minecraft, semble amusant   
+http://thepythongamebook.com/en:start  
+Online, semble très complet  
 
 ### Pygame Subset for Android (pgs4a)
-mobile app development: pour faire tourner les programmes sur tablette/smartphone android 
-Download + examples:
-http://pygame.renpy.org/
-Autres exemples:
-https://github.com/codetricity/pychildren
+mobile app development: pour faire tourner les programmes sur tablette/smartphone android   
+Download + examples:  
+http://pygame.renpy.org/  
+Autres exemples:  
+https://github.com/codetricity/pychildren  
 
 
 
