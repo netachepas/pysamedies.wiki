@@ -12,11 +12,12 @@ aussi installer les dependances: numpy (et ...?)
 http://matplotlib.org/downloads.html
 ### Gérard Swinnen "Apprendre à programmer avec Python"
 http://inforef.be/swi/download/apprendre_python.pdf
+
 http://inforef.be/swi/download/apprendre_python.odt
   
 ## Downloads proposés/Adresses utiles
 ### Pycharm
-Un éditeur python open source & free (version community) qui me semble excellent (e.a. on peut faire tourner le programme à l'intérieur de l'éditeur, et on ne doit pas passer par la ligne de commande)
+Un éditeur python open source & free (version community) que j'utilise maintenant et que je trouve excellent (e.a. on peut faire tourner le programme à l'intérieur de l'éditeur, et on ne doit pas passer par la ligne de commande)
 https://www.jetbrains.com/pycharm/download
 
 ### Matplotlib/Pyplot
