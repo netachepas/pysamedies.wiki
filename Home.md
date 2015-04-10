@@ -1,6 +1,4 @@
-Welcome to the pysamedies wiki!
-
-Overview des tout les modules/tutorials etc. qui nous semblent utiles.
+Overview de tout les modules/tutorials etc. qui nous semblent utiles.
 * "Downloads convenus": ceux qu'on a déjà décidé ensemble d'installer et d'explorer et/ou utiliser.
 * "Downloads proposés" sont les bonnes trouvailles, qui ne sont pas nécessairement adopté par tout le monde (ou pas encore). On peut y ajouter tout ce qu'on trouve, pour que les autres puissent y jeter un coup d'oeil. si tout le monde trouve que c'est utile, le lien peut être déplancé dans la première catégorie. (Je propose qu'on y met seulement des choses qu'on a soi-même déjà examiné un peu et qu'on veut proposer aux autres, pas des liens "qui pourraient peut-être être intéressant à explorer un jour", sinon on ne s'en sortira plus :-)
 
