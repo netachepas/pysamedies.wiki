@@ -33,6 +33,8 @@ http://usingpython.com/pygame-intro/
 Online, bonne explication pour faire un game style minecraft, semble amusant   
 http://thepythongamebook.com/en:start  
 Online, semble très complet  
+une autre proposition
+http://openclassrooms.com/courses/interface-graphique-pygame-pour-python
 
 ### Pygame Subset for Android (pgs4a)
 mobile app development: pour faire tourner les programmes sur tablette/smartphone android   
