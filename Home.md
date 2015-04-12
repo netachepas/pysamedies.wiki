@@ -37,7 +37,9 @@ Online, semble très complet
 ### Pygame Subset for Android (pgs4a)
 mobile app development: pour faire tourner les programmes sur tablette/smartphone android   
 Download + examples:  
-http://pygame.renpy.org/  
+http://pygame.renpy.org/ 
+Installation et creation de key:
+http://pygame.renpy.org/android-packaging.html#step-1-installing-pgs4a-and-its-dependencies 
 Autres exemples:  
 https://github.com/codetricity/pychildren  
 
