@@ -27,6 +27,8 @@ http://www.ast.uct.ac.za/~sarblyth/pythonGuide/PythonPlottingBeginnersGuide.pdf
 bonne intro très courte (15 pages) pour l'utilisation essentielle
 
 ### Pygame Tutorials
+http://openclassrooms.com/courses/interface-graphique-pygame-pour-python  
+tutoriel online en français
 http://pygame.org/wiki/tutorials#Fran%C3%A7ais%20%28french%29  
 un tutoriel online en français   
 http://usingpython.com/pygame-intro/  
