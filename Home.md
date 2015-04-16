@@ -37,6 +37,11 @@ http://thepythongamebook.com/en:start
 Online, semble très complet  
 une autre proposition
 http://openclassrooms.com/courses/interface-graphique-pygame-pour-python
+Pygame cheatsheet - (les commandes essentielles)
+http://www.cogsci.rpi.edu/~destem/gamedev/pygame.pdf
+Newbies guide (qqs conseils essentiels)
+https://www.pygame.org/docs/tut/newbieguide.html
+
 
 ### Pygame Subset for Android (pgs4a)
 mobile app development: pour faire tourner les programmes sur tablette/smartphone android   
