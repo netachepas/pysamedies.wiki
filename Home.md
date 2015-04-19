@@ -22,7 +22,7 @@ https://www.jetbrains.com/pycharm/download
 http://matplotlib.org/api/pyplot_summary.html  
 overview de toutes les commandes pyplot  
 http://matplotlib.org/examples/index.html  
-overview de ce qui possible avec matplotlib + code  
+overview de ce qui est possible avec matplotlib + code  
 http://www.ast.uct.ac.za/~sarblyth/pythonGuide/PythonPlottingBeginnersGuide.pdf  
 bonne intro très courte (15 pages) pour l'utilisation essentielle
 
