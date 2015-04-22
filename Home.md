@@ -14,6 +14,13 @@ http://inforef.be/swi/download/apprendre_python.odt
 (on est au chapitre 10, on a passé le 8 et 9)
   
 ## Downloads proposés/Adresses utiles
+
+### wxPython
+Librairie communautaire permettant de créer facilement des interfaces graphiques.
+http://www.wxpython.org/download.php
+Construire une interface graphique pas à pas en Python avec wxPython:
+http://sebsauvage.net/python/gui/index_fr.html
+
 ### Pycharm
 Un éditeur python open source & free (version community) que j'utilise maintenant et que je trouve excellent (e.a. on peut faire tourner le programme à l'intérieur de l'éditeur, et on ne doit pas passer par la ligne de commande)  
 https://www.jetbrains.com/pycharm/download
@@ -41,7 +48,6 @@ Pygame cheatsheet - (les commandes essentielles)
 http://www.cogsci.rpi.edu/~destem/gamedev/pygame.pdf
 Newbies guide (qqs conseils essentiels)
 https://www.pygame.org/docs/tut/newbieguide.html
-
 
 ### Pygame Subset for Android (pgs4a)
 mobile app development: pour faire tourner les programmes sur tablette/smartphone android   
