@@ -16,9 +16,9 @@ http://inforef.be/swi/download/apprendre_python.odt
 ## Downloads proposés/Adresses utiles
 
 ### wxPython
-Librairie communautaire permettant de créer facilement des interfaces graphiques.
-http://www.wxpython.org/download.php
-Construire une interface graphique pas à pas en Python avec wxPython:
+Librairie communautaire permettant de créer facilement des interfaces graphiques.  
+http://www.wxpython.org/download.php  
+Construire une interface graphique pas à pas en Python avec wxPython:  
 http://sebsauvage.net/python/gui/index_fr.html
 
 ### Pycharm
