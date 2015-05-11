@@ -2,9 +2,10 @@ Overview de tout les modules/tutorials etc. qui nous semblent utiles.
 * "Downloads convenus": ceux qu'on a déjà décidé ensemble d'installer et d'explorer et/ou utiliser.
 * "Downloads proposés" sont les bonnes trouvailles, qui ne sont pas nécessairement adoptées par tout le monde (ou pas encore). On peut y ajouter tout ce qu'on trouve, pour que les autres puissent y jeter un coup d'oeil. si tout le monde trouve que c'est utile, le lien peut être déplacé dans la première catégorie. (Je propose qu'on y met seulement des choses qu'on a soi-même déjà examiné un peu et qu'on veut proposer aux autres, pas des liens "qui pourraient peut-être être intéressants à explorer un jour", sinon on ne s'en sortira plus :-)
 
-
+* à vous couper le souffle
 https://pzwiki.wdka.nl/mediadesign/Twenty_things_to_do_with_a_python_script
-
+* pour travailler avec des graphes
+https://pythonhaven.wordpress.com/2009/12/09/generating_graphs_with_pydot/
 
 ## Downloads convenus:
 ### Pygame
